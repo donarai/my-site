@@ -46,14 +46,17 @@
 		// see https://opennext.js.org/cloudflare/howtos/image
 		"binding": "IMAGES"
 	},
-	// チャットルーム。クラスは worker/chat-room.ts
+	// チャットルームとポンの部屋。クラスは worker/chat-room.ts と worker/creature-room.ts
 	"durable_objects": {
 		"bindings": [
-			{ "name": "CHAT_ROOM", "class_name": "ChatRoom" }
+			{ "name": "CHAT_ROOM", "class_name": "ChatRoom" },
+			{ "name": "CREATURE_ROOM", "class_name": "CreatureRoom" }
 		]
 	},
-	// 無料プランで使える SQLite 型の Durable Object として登録する
+	// 無料プランで使える SQLite 型の Durable Object として登録する。
+	// 一度デプロイした tag は書き換えず、クラスを増やすときは新しい tag を足す
 	"migrations": [
-		{ "tag": "v1", "new_sqlite_classes": ["ChatRoom"] }
+		{ "tag": "v1", "new_sqlite_classes": ["ChatRoom"] },
+		{ "tag": "v2", "new_sqlite_classes": ["CreatureRoom"] }
 	]
 }
