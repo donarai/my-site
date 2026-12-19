@@ -1,4 +1,4 @@
-export type HobbyCategory = "お笑い" | "音楽";
+export type HobbyCategory = "お笑い" | "音楽" | "美術";
 
 export type HobbyEvent = {
 	date: string; // YYYY-MM-DD
@@ -12,6 +12,86 @@ export type HobbyEvent = {
 
 // 表示側で日付順に並び替える
 export const hobbyEvents: HobbyEvent[] = [
+	{
+		date: "2026-12-11",
+		category: "お笑い",
+		event: "ジャルジャル単独ライブ「マルゲリータ男とキャンパスガール ～JARUJARU CONTE TOUR 2026AW～」",
+		location: "IMM THEATER",
+		link: "https://jarujaru.com/news/411",
+		acts: ["ジャルジャル"],
+	},
+	{
+		date: "2026-11-28",
+		category: "音楽",
+		event: "PSYCHIC FES 2026",
+		location: "心斎橋BIGCAT ほか",
+		link: "https://pkshampoo.jp/psychicfes/event.html",
+		comment: "DAY・NIGHTどちらも参加",
+		acts: [
+			"PK shampoo",
+			"Wienners",
+			"sidenerds",
+			"トップシークレットマン",
+			"キュウソネコカミ",
+			"アフターソウル",
+		],
+	},
+	{
+		date: "2026-11-25",
+		category: "お笑い",
+		event: "電池の切れかけた蟹50",
+		location: "ルミネtheよしもと",
+		link: "https://x.com/lumineyoshimoto/status/2125399008164323458",
+		acts: ["粗品"],
+	},
+	{
+		date: "2026-11-17",
+		category: "お笑い",
+		event: "せいやのお笑いライブvol.53",
+		location: "ルミネtheよしもと",
+		link: "https://x.com/lumineyoshimoto/status/2122502964732666348",
+		acts: ["せいや"],
+	},
+	{
+		date: "2026-10-16",
+		category: "音楽",
+		event: "Road To PSYCHIC FES【東京】",
+		location: "新代田FEVER",
+		link: "https://pkshampoo.jp/event/road-to-psychic-fes/",
+		acts: ["PK shampoo", "クリトリック・リス", "SuiseiNoboAz"],
+	},
+	{
+		date: "2026-10-04",
+		category: "音楽",
+		event: "「うわ！奥の方で絡まっています！」リリースイベント",
+		location: "下北沢ReG",
+		link: "https://livepocket.jp/e/daikonsentokyo",
+		acts: ["ひがしやしき", "Quno", "Humungas"],
+	},
+	{
+		date: "2026-09-29",
+		category: "お笑い",
+		event: "電池の切れかけた蟹48",
+		location: "ルミネtheよしもと",
+		link: "https://x.com/lumineyoshimoto/status/2104739358989537289",
+		acts: ["粗品"],
+	},
+	{
+		date: "2026-08-31",
+		category: "美術",
+		event: "フェルメール《真珠の耳飾りの少女》展",
+		location: "大阪中之島美術館",
+		link: "https://vermeer2026.exhibit.jp/",
+		acts: ["フェルメール"],
+	},
+	{
+		date: "2026-08-27",
+		category: "お笑い",
+		event: "せいやのお笑いライブvol.51",
+		location: "ルミネtheよしもと",
+		link: "https://x.com/lumineyoshimoto/status/2092773846864863689",
+		acts: ["せいや"],
+	},
 	{
 		date: "2026-07-26",
 		category: "お笑い",

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 const categoryStyle: Record<string, string> = {
 	お笑い: "bg-orange-50 text-orange-700",
 	音楽: "bg-blue-50 text-blue-700",
+	美術: "bg-emerald-50 text-emerald-700",
 };
 
 export default async function HobbyPage({
