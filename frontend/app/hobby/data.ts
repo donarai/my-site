@@ -13,6 +13,15 @@ export type HobbyEvent = {
 // 表示側で日付順に並び替える
 export const hobbyEvents: HobbyEvent[] = [
 	{
+		date: "2026-12-15",
+		category: "音楽",
+		event: "イニミニレカピカ",
+		location: "LINE CUBE SHIBUYA",
+		link: "https://wmg.jp/seiyaishikawa/news/108268",
+		comment: "石川晟也、2nd音楽ライブ",
+		acts: ["せいや"],
+	},
+	{
 		date: "2026-12-11",
 		category: "お笑い",
 		event: "ジャルジャル単独ライブ「マルゲリータ男とキャンパスガール ～JARUJARU CONTE TOUR 2026AW～」",
