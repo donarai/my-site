@@ -66,7 +66,7 @@ export const hobbyEvents: HobbyEvent[] = [
 		event: "「うわ！奥の方で絡まっています！」リリースイベント",
 		location: "下北沢ReG",
 		link: "https://livepocket.jp/e/daikonsentokyo",
-		acts: ["ひがしやしき", "Quno", "Humungas"],
+		acts: ["ひがしやしき"],
 	},
 	{
 		date: "2026-09-29",
